@@ -1,0 +1,18 @@
+@baseUrl = http://localhost:3000
+
+### check user
+
+GET {{baseUrl}}/users/check/user123
+
+### update user
+
+POST {{baseUrl}}/users/update/user123
+Content-Type: application/json
+
+{ 
+    "constructor": { 
+        "prototype": { 
+            "isAdmin": true 
+        } 
+    } 
+}
