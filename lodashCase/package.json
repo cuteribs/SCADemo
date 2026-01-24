@@ -2,7 +2,7 @@
   "name": "lodashcase",
   "version": "1.0.0",
   "dependencies": {
-    "express": "5.1.0",
+    "express": "5.2.0",
     "lodash": "4.17.11"
   }
 }
